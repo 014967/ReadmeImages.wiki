@@ -43,6 +43,7 @@ implementation "androidx.constraintlayout:constraintlayout-compose:1.1.0-alpha09
 위의 동작을 MotionLayout으로 만들어보겠습니다.
 
 ## 컴포저블로 필요한 요소는 다음으로 지정했습니다.
+![KakaoTalk_Photo_2023-05-24-20-04-08](https://github.com/014967/ReadmeImages/assets/62296097/bdd90c16-d008-4648-b5d5-1113214c39c1)
 
 ## 각각 후다닥 만들어보자.
 
