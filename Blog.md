@@ -37,6 +37,8 @@ implementation "androidx.constraintlayout:constraintlayout-compose:1.1.0-alpha09
 1.1.0부터 json에서 onSwipe를 JSON에서 지정할 수 있어서 저는1.1.0버전을 사용해보도록하겠습니다.
 
 ## MotionLayout으로 어떤 것을 만들어볼까?
+![snack_details](https://github.com/014967/ReadmeImages/assets/62296097/a981266e-95c3-4d09-ae2c-37e13b62b95f)
+
 
 위의 동작을 MotionLayout으로 만들어보겠습니다.
 
