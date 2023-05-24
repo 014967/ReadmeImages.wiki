@@ -128,4 +128,5 @@ start에서는 초기의 Composable들의 위치를 잡아주면 됩니다.
 constraint의 사용법처럼 top, start, bottom, end의 범위를 잡아주시면 되고, width나 height 도 지정할 수 있습니다.
 
 
-<img width="384" alt="스크린샷 2023-05-24 오후 8 20 50" src="https://github.com/014967/ReadmeImages/assets/62296097/1f51ee1c-2986-4bac-8dba-3ede1ed160f2">
+![KakaoTalk_Photo_2023-05-24-20-24-36](https://github.com/014967/ReadmeImages/assets/62296097/5d3e32ce-b699-4bce-9cf4-c148786551d0)
+
