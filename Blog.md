@@ -133,4 +133,5 @@ constraint의 사용법처럼 top, start, bottom, end의 범위를 잡아주시�
 
 https://github.com/014967/ReadmeImages/assets/62296097/5c6276b8-bd6a-47d1-aab4-81d731708d21
 
+![out1](https://github.com/014967/ReadmeImages/assets/62296097/71e5d650-bd00-4515-9016-3aa45068e9e8)
 
